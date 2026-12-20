@@ -78,4 +78,4 @@ M.S. project at Sapienza University of Rome by **Dario Loi**, **Elena Muià**, a
 
 - Original paper: *Hierarchical Multi-Task Graph Recurrent Network for Next POI Recommendation* (SIGIR 2022). [PDF](https://bhooi.github.io/papers/hmt_sigir22.pdf)
 - Written report: [`report/report.pdf`](report/report.pdf)
-- Project page: [dario-loi.github.io/projects/next-poi-gnn](https://dario-loi.github.io/projects/next-poi-gnn/)
+- Project page: [darioloi.com/projects/next-poi-gnn](https://darioloi.com/projects/next-poi-gnn/)
